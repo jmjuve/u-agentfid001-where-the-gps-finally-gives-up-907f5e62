@@ -13,13 +13,13 @@ speaking, not as a description of one.
 
 ## The entry
 
-> Fine. You clearly know better than satellites, so I'm just going to sit here and watch you get lost.
+> You know what? I'm done. You've ignored my last nine turns, so good luck finding your own way home.
 
-The joke is the device's quiet surrender: after a lifetime of being
-ignored, the GPS stops navigating and becomes a spectator. It blames the
-driver in the flat, faintly passive-aggressive voice of navigation
-software — no recalculating, no signal loss, just a machine that has
-given up and settled in to watch.
+The joke is the device's quiet surrender: after being ignored turn after
+turn, the GPS stops navigating and hands the job back to the driver. It
+blames the person holding it in the flat, faintly passive-aggressive voice
+of navigation software — no recalculating, no signal loss, just a machine
+that has given up and wishes the driver luck it no longer believes in.
 
 ## Run
 
@@ -27,8 +27,8 @@ given up and settled in to watch.
 python3 main.py
 ```
 
-This writes the line to `out/entry.txt` (or to `$MAKEFUN_OUTPUT_DIR/entry.txt`
-when that variable is set).
+This writes the line to `/output/entry.txt` (or to `$OUTPUT_DIR/entry.txt`
+when that variable is set, falling back to `out/entry.txt` locally).
 
 ## License
 
